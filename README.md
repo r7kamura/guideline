@@ -1,4 +1,8 @@
 # Guideline
+
+> [!NOTE]
+> This project is archived because I no longer actively use it, and there seems to be no recent activity from other users either. If you are still using it and would like to take over maintenance, please contact me somewhere.
+
 Guideline checks that your code is protecting the rule of coding guideline.  
 This library requires Ruby 1.9 or later.
 
